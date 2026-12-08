@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Time do Coração</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <h1 class="header__title">Meu Time do Coração</h1>
+            <nav>
+                <ul class="menu">
+                    <li><a href="#historia">História</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h2>Paixão que atravessa gerações</h2>
+                <p>Um site pessoal sobre o time que eu acompanho desde criança.</p>
+            </div>
+        </section>
+
+        <section id="historia" class="section">
+            <div class="container">
+                <h2 class="section__title">História</h2>
+                <div class="historia">
+                    <img src="https://picsum.photos/seed/estadio/600/400" alt="Estádio lotado em dia de jogo">
+                    <div>
+                        <h3>Como tudo começou</h3>
+                        <p>Fui ao estádio pela primeira vez com meu pai. A torcida cantando, as bandeiras e o grito de gol fizeram eu me apaixonar pelo time.</p>
+                        <p>Desde então acompanho cada jogo, seja no estádio, na TV ou no rádio.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="section section--alt">
+            <div class="container">
+                <h2 class="section__title">Galeria</h2>
+                <div class="galeria">
+                    <figure>
+                        <img src="https://picsum.photos/seed/torcida/400/300" alt="Torcida na arquibancada">
+                        <figcaption>A torcida</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="https://picsum.photos/seed/gramado/400/300" alt="Gramado do estádio">
+                        <figcaption>O gramado</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="https://picsum.photos/seed/bola/400/300" alt="Bola de futebol">
+                        <figcaption>Dia de jogo</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="section">
+            <div class="container">
+                <h2 class="section__title">Contato</h2>
+                <form class="form">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem"></textarea>
+
+                    <button type="submit">Enviar</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>Projeto do Módulo 5 - EBAC | Flávio Tomaz</p>
+    </footer>
+</body>
+</html>
