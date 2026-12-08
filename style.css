@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #222;
+    background-color: #fafafa;
+}
+
+h1, h2, h3 {
+    font-family: 'Oswald', sans-serif;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.container {
+    max-width: 1024px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.header {
+    background-color: #b00000;
+    color: #fff;
+    padding: 16px 0;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 80px 0;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 8px;
+}
+
+.section {
+    padding: 56px 0;
+}
+
+.section--alt {
+    background-color: #eee;
+}
+
+.section__title {
+    font-size: 32px;
+    margin-bottom: 24px;
+    color: #b00000;
+}
+
+.historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.historia img {
+    border-radius: 8px;
+}
+
+.historia p {
+    margin-top: 12px;
+    line-height: 1.6;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.galeria img {
+    border-radius: 8px;
+}
+
+.galeria figcaption {
+    text-align: center;
+    margin-top: 8px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+}
+
+.form label {
+    font-weight: bold;
+    margin: 12px 0 4px;
+}
+
+.form input,
+.form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.form button {
+    margin-top: 16px;
+    padding: 12px;
+    background-color: #b00000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.footer {
+    background-color: #111;
+    color: #fff;
+    text-align: center;
+    padding: 24px 0;
+}
+
+@media (max-width: 767px) {
+    .header .container {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .historia,
+    .galeria {
+        grid-template-columns: 1fr;
+    }
+}
